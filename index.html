@@ -79,6 +79,7 @@ input[type=range]::-moz-range-thumb{width:13px;height:13px;border:none;border-ra
 /* Corner tag */
 #tag{position:absolute;top:14px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.28em;color:var(--neon);
   text-shadow:0 0 10px rgba(0,255,135,.7);pointer-events:none;opacity:.9;font-weight:700}
+#simBadge{display:inline-block;margin-left:10px;padding:2px 8px;border:1px solid var(--yellow);border-radius:20px;color:var(--yellow);font-size:9px;letter-spacing:.22em;text-shadow:none;background:rgba(255,204,0,.08)}
 #tag b{color:var(--cyan);text-shadow:0 0 10px rgba(96,239,255,.7)}
 /* Toast */
 #toast{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:rgba(0,255,135,.14);border:1px solid var(--line);
@@ -131,7 +132,7 @@ input[type=range]::-moz-range-thumb{width:13px;height:13px;border:none;border-ra
 <div id="app">
   <canvas id="stage"></canvas>
 
-  <div id="tag">WEAVER <b>//</b> DoubleA</div>
+  <div id="tag">WEAVER <b>//</b> DoubleA <span id="simBadge" title="Simulated data — not live hardware">SIMULATION</span></div>
 
   <!-- ===================== LEFT PANEL: graph + viewport ===================== -->
   <div id="leftPanel" class="panel" data-sheet="build">
