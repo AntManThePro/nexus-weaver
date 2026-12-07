@@ -1,4 +1,4 @@
-# NEXUS Weaver
+# NEX•US Weaver
 
 **A live hardware ⇄ software dataflow weaver.** Wire sensors into CPU/GPU/TPU lanes, memory buffers and actuators; watch real packets flow; inject your own kernel while it runs; then hit **TRAIN** and watch gradient descent rewire the bus weights to hit your throughput targets.
 
@@ -6,7 +6,7 @@ One HTML file. No build step. Vanilla JS + Canvas 2D.
 
 **Live demo:** https://antmanthepro.github.io/nexus-weaver/  *(placeholder: goes live once Pages is enabled)*
 
-![NEXUS Weaver mid-training](assets/preview.png)
+![NEX•US Weaver mid-training](assets/preview.png)
 
 > Everything on screen is simulated. Throughput, power and error numbers come from the in-browser simulation, not from real hardware.
 

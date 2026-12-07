@@ -3,13 +3,18 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>NEXUS Weaver v1 // DoubleA</title>
-<meta name="description" content="NEXUS Weaver — a live hardware/software dataflow weaver with kernel injection and a visual training loop. By DoubleA (@AntManThePro)." />
+<title>NEX•US Weaver v1 // DoubleA</title>
+<meta name="description" content="NEX•US Weaver — a live hardware/software dataflow weaver with kernel injection and a visual training loop. By DoubleA (@AntManThePro)." />
 <!-- Tailwind Play CDN (needs network). Critical layout CSS is inlined below so the app degrades gracefully offline. -->
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/x-icon" href="favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="manifest" href="manifest.webmanifest" />
 <style>
 /* ============================================================
    CRITICAL / SELF-CONTAINED CSS
@@ -247,7 +252,7 @@ input[type=range]::-moz-range-thumb{width:13px;height:13px;border:none;border-ra
 
   <!-- Boot overlay -->
   <div id="boot">
-    <div class="big">NEXUS <b>WEAVER</b></div>
+    <div class="big">NEX•US <b>WEAVER</b></div>
     <div class="bl">&gt; init nexus-weaver core v1.0.0 ...</div>
     <div class="bl">&gt; mapping hardware bus fabric [IMU · MIC · RF-SDR] ok</div>
     <div class="bl">&gt; spinning compute lanes CPU/GPU/TPU ... ok</div>
@@ -259,7 +264,7 @@ input[type=range]::-moz-range-thumb{width:13px;height:13px;border:none;border-ra
 </div>
 <script>
 /* ============================================================================
-   NEXUS WEAVER v1  —  hardware/software dataflow weaver
+   NEX•US WEAVER v1  —  hardware/software dataflow weaver
    by DoubleA (@AntManThePro).  Single-file, vanilla JS + Canvas 2D.
 
    SECTIONS
@@ -1157,7 +1162,7 @@ let lastPayloads=null;
 function compilePayload(){
   const st=serializeGraph();
   const json=JSON.stringify(st,null,2);
-  const js='/* NEXUS Weaver payload — createNexusGraph(canvas, GRAPH). React: useEffect(()=>{const g=createNexusGraph(ref.current,GRAPH);return g.stop;},[]) */\n'+
+  const js='/* NEX•US Weaver payload — createNexusGraph(canvas, GRAPH). React: useEffect(()=>{const g=createNexusGraph(ref.current,GRAPH);return g.stop;},[]) */\n'+
     'var GRAPH='+JSON.stringify(st)+';\n'+minifyJS(RUNTIME_SRC)+';';
   const step='/* pure step(state, dt) -> new state (fluid approximation). state = GRAPH JSON + {levels,time}. No DOM, no mutation. */\n'+minifyJS(STEP_SRC)+';';
   lastPayloads={json,js,step};
